@@ -1,5 +1,3 @@
-# TO THINK - PAULINA ;>
-
 ## Number of Exclusions
 
 My proposition:
